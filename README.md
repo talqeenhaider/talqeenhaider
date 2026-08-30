@@ -19,8 +19,13 @@ I'm a Final Year Computer Science student passionate about Artificial Intelligen
 
 ## 🛠️ Tech Stack
 
-**Languages**
-Python · C++ · SQL
+### Languages
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white)
 
 **AI / Machine Learning**
 Scikit-learn · TensorFlow · PyTorch · Pandas · NumPy · Matplotlib · Seaborn · Jupyter
