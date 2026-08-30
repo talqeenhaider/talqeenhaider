@@ -63,6 +63,15 @@ I'm a Final Year Computer Science student passionate about Artificial Intelligen
 
 ---
 
+## 📂 Featured Projects
+
+| Project | Description | Tech Stack |
+|---|---|---|
+| [AI Tool-Calling Assistant](https://github.com/talqeenhaider/AI-Tool-Calling) | AI assistant that automatically selects and executes tools based on user requests, including calculator, date, and web search tools. | Python, LangChain, OpenRouter, DuckDuckGo, dotenv |
+| [Satellite Image Classification](https://github.com/talqeenhaider/Satellite-Image-Classification) | Deep learning project using CNNs to classify satellite images into cloudy, desert, green area, and water categories with ~96% validation accuracy. | Python, TensorFlow, Keras, NumPy, Matplotlib, Seaborn, Scikit-learn |
+| [House Price Prediction](https://github.com/talqeenhaider/house_price_prediction) | End-to-end machine learning project for predicting house prices using data preprocessing, EDA, regression models, and performance evaluation. | Python, Scikit-learn, Pandas, NumPy, Matplotlib |
+| [E-Commerce RAG Chatbot](YOUR-RAG-REPO-LINK) | AI-powered e-commerce support chatbot that retrieves information from PDF documents and generates grounded answers using RAG and an LLM. | Python, LangChain, ChromaDB, Hugging Face, OpenRouter, Flask |
+
 
 
 
