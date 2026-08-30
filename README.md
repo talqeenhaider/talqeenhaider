@@ -8,12 +8,12 @@ I'm a Final Year Computer Science student passionate about Artificial Intelligen
 
 ## 🤖 What I'm Working On
 
-🔹 Building AI & Machine Learning projects with Python
-🔹 Exploring Generative AI, RAG, LangChain & LLMs
-🔹 Developing AI Agents and Tool-Calling applications
-🔹 Exploring AI Automation and workflow automation
-🔹 Building real-world AI-powered automation solutions
-🔹 Improving my skills in AI Engineering, Machine Learning & Automation
+- 🔹 Building AI & Machine Learning projects with Python
+- 🔹 Exploring Generative AI, RAG, LangChain & LLMs
+- 🔹 Developing AI Agents and Tool-Calling applications
+- 🔹 Exploring AI Automation and workflow automation
+- 🔹 Building real-world AI-powered automation solutions
+- 🔹 Improving my skills in AI Engineering, Machine Learning & Automation
 
 ---
 
