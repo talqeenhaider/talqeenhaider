@@ -74,13 +74,18 @@ I'm a Final Year Computer Science student passionate about Artificial Intelligen
 
 ---
 
+## 🎓 Education & Experience
 🎓 Post Associate Degree Program — Federal Urdu University of Arts, Science & Technology (FUUAST) (2024–Expected Jan 2027)  
 🎓 Associate Degree Program — Quaid-e-Azam University (2022–2024)  
 📚 High Impact IT Training in Data Science, AI & Blockchain — NUST PDC & NAVTTC (Jun 2024–Dec 2024)  
 
 💼 AI Intern — NITB(National Information Technology Board) (2 Jul 2026–2 sep 2026)  
 
+## 🤝 Connect With Me
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/talqeenhaider/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/talqeenhaider)
 
 <!--
 **talqeenhaider/talqeenhaider** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
