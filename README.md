@@ -72,7 +72,13 @@ I'm a Final Year Computer Science student passionate about Artificial Intelligen
 | [House Price Prediction](https://github.com/talqeenhaider/house_price_prediction) | End-to-end machine learning project for predicting house prices using data preprocessing, EDA, regression models, and performance evaluation. | Python, Scikit-learn, Pandas, NumPy, Matplotlib |
 | [E-Commerce RAG Chatbot](YOUR-RAG-REPO-LINK) | AI-powered e-commerce support chatbot that retrieves information from PDF documents and generates grounded answers using RAG and an LLM. | Python, LangChain, ChromaDB, Hugging Face, OpenRouter, Flask |
 
+---
 
+🎓 Post Associate Degree Program — Federal Urdu University of Arts, Science & Technology (FUUAST) (2024–Expected Jan 2027)  
+🎓 Associate Degree Program — Quaid-e-Azam University (2022–2024)  
+📚 High Impact IT Training in Data Science, AI & Blockchain — NUST PDC & NAVTTC (Jun 2024–Dec 2024)  
+
+💼 AI Intern — NITB(National Information Technology Board) (2 Jul 2026–2 sep 2026)  
 
 
 
