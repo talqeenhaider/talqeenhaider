@@ -1,4 +1,8 @@
-## Hi there 👋
+## Hi, I'm Talqeen Haider 👋
+
+# Final Year CS Student · AI Engineer · Machine Learning Enthusiast
+
+I'm a Final Year Computer Science student passionate about Artificial Intelligence, Machine Learning, and Generative AI. I enjoy building practical projects using Python, LangChain, RAG, LLMs, and machine learning. Currently focused on improving my AI engineering skills and building real-world projects.
 
 <!--
 **talqeenhaider/talqeenhaider** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
