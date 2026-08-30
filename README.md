@@ -28,19 +28,39 @@ I'm a Final Year Computer Science student passionate about Artificial Intelligen
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white)
 
 **AI / Machine Learning**
-Scikit-learn · TensorFlow · PyTorch · Pandas · NumPy · Matplotlib · Seaborn · Jupyter
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat&logo=matplotlib&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat&logo=python&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
 
 **Generative AI**
-LangChain · RAG · ChromaDB · LLMs · Prompt Engineering · Ollama
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-FF6F00?style=flat&logo=bookstack&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F61?style=flat&logo=chroma&logoColor=white)
+![LLMs](https://img.shields.io/badge/LLMs-412991?style=flat&logo=openai&logoColor=white)
+![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-8A2BE2?style=flat&logo=openai&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white)
 
 **AI Agents & Automation**
-AI Agents · Tool Calling · Tool Binding · Workflow Automation
+![AI Agents](https://img.shields.io/badge/AI%20Agents-412991?style=flat&logo=openai&logoColor=white)
+![Tool Calling](https://img.shields.io/badge/Tool%20Calling-FF6F00?style=flat&logo=tools&logoColor=white)
+![Tool Binding](https://img.shields.io/badge/Tool%20Binding-1C3C3C?style=flat&logo=chainlink&logoColor=white)
+![Workflow Automation](https://img.shields.io/badge/Workflow%20Automation-4285F4?style=flat&logo=workflow&logoColor=white)
 
 **Web & APIs**
-Flask · REST APIs · HTML · CSS
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-009688?style=flat&logo=fastapi&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat&logo=css3&logoColor=white)
 
 **Tools**
-Git · GitHub · VS Code · Canva
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
+
 
 
 
