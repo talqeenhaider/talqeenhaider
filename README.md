@@ -1,6 +1,6 @@
-## Hi, I'm Talqeen Haider 👋
+# Hi, I'm Talqeen Haider 👋
 
-# Final Year CS Student · AI Engineer · Machine Learning Enthusiast
+### Final Year CS Student · AI Engineer · Machine Learning Enthusiast
 
 I'm a Final Year Computer Science student passionate about Artificial Intelligence, Machine Learning, and Generative AI. I enjoy building practical projects using Python, LangChain, RAG, LLMs, and machine learning. Currently focused on improving my AI engineering skills and building real-world projects.
 
